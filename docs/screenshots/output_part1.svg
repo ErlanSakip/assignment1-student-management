@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1014" height="544" viewBox="0 0 1014 544">
+<rect width="1014" height="544" rx="8" fill="#1e1e1e"/>
+<rect width="1014" height="28" rx="8" fill="#373737"/><rect y="20" width="1014" height="8" fill="#373737"/>
+<circle cx="18" cy="14" r="6" fill="#ff5f56"/><circle cx="38" cy="14" r="6" fill="#ffbd2e"/><circle cx="58" cy="14" r="6" fill="#27c93f"/>
+<text x="507" y="19" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" fill="#c8c8c8">Terminal — src</text>
+<g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve">
+<text x="20" y="52" fill="#78dc78">$ javac *.java &amp;&amp; java Main</text>
+<text x="20" y="96" fill="#64b4ff">===== 1. Creating students =====</text>
+<text x="20" y="118" fill="#e6e6e6">Student{name='Aruzhan Bekova', id='230101', major='Big Data Analysis', gpa=0.00, credits=0, honors=no}</text>
+<text x="20" y="140" fill="#e6e6e6">Student{name='Daniyar Omarov', id='230102', major='Software Engineering', gpa=0.00, credits=0, honors=no}</text>
+<text x="20" y="162" fill="#e6e6e6">Student{name='Madina Seitkali', id='230103', major='Cybersecurity', gpa=0.00, credits=0, honors=no}</text>
+<text x="20" y="184" fill="#e6e6e6">Student{name='Nurlan Zhakupov', id='230104', major='Big Data Analysis', gpa=0.00, credits=0, honors=no}</text>
+<text x="20" y="206" fill="#e6e6e6">Student{name='Aigerim Tulegen', id='230105', major='Computer Science', gpa=0.00, credits=0, honors=no}</text>
+<text x="20" y="228" fill="#e6e6e6">Student{name='Timur Akhmetov', id='230106', major='Media Technologies', gpa=0.00, credits=0, honors=no}</text>
+<text x="20" y="272" fill="#64b4ff">===== 2. Updating GPA and credits =====</text>
+<text x="20" y="294" fill="#e6e6e6">Student{name='Aruzhan Bekova', id='230101', major='Big Data Analysis', gpa=3.72, credits=60, honors=yes}</text>
+<text x="20" y="316" fill="#e6e6e6">Student{name='Daniyar Omarov', id='230102', major='Software Engineering', gpa=2.95, credits=45, honors=no}</text>
+<text x="20" y="338" fill="#e6e6e6">Student{name='Madina Seitkali', id='230103', major='Cybersecurity', gpa=3.50, credits=52, honors=yes}</text>
+<text x="20" y="360" fill="#e6e6e6">Student{name='Nurlan Zhakupov', id='230104', major='Big Data Analysis', gpa=3.10, credits=76, honors=no}</text>
+<text x="20" y="382" fill="#e6e6e6">Student{name='Aigerim Tulegen', id='230105', major='Computer Science', gpa=3.88, credits=58, honors=yes}</text>
+<text x="20" y="404" fill="#e6e6e6">Student{name='Timur Akhmetov', id='230106', major='Media Technologies', gpa=2.40, credits=30, honors=no}</text>
+<text x="20" y="448" fill="#64b4ff">===== 3. Invalid data handling =====</text>
+<text x="20" y="470" fill="#ff8c78">Caught: GPA must be between 0.0 and 4.0, got 4.7</text>
+<text x="20" y="492" fill="#ff8c78">Caught: Added credits must be positive, got -5</text>
+<text x="20" y="514" fill="#ff8c78">Caught: Name cannot be empty</text>
+</g></svg>
